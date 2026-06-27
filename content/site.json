@@ -1,0 +1,69 @@
+{
+  "dominio": "https://www.leonardoribeirofotografia.com.br",
+  "whatsapp": "5524999774720",
+  "whatsappMessage": "Olá! Gostaria de saber mais sobre os serviços de fotografia.",
+  "email": "Leonardoribeirofotografo@hotmail.com",
+  "telefone": "(24) 99977-4720",
+  "cidade": "R. Joana D'arc, 182 - Lot. Airuoca, Barra Mansa, RJ — Brasil",
+  "instagram": "https://www.instagram.com/leonardo_ribeiro_fotografia/",
+  "facebook": "https://www.facebook.com/leonardo.ribeiro.1675275",
+  "heroImage": "banners/hero.png",
+  "estudioImage": "img/estudio.png",
+  "logo": "img/logo-branco.png",
+  "home": {
+    "heroSubtitulo": "Estúdio de Fotografia",
+    "heroNome": "Leonardo Ribeiro",
+    "heroTexto": "Transformamos momentos em memórias eternas. Especialistas em casamentos, aniversários e ensaios fotográficos com elegância e sensibilidade.",
+    "aboutTitulo": "Arte em cada clique",
+    "aboutParagrafo1": "Há mais de uma década registramos histórias de amor, celebrações e momentos únicos. Nossa equipe combina técnica refinada com olhar artístico para entregar fotografias que emocionam.",
+    "aboutParagrafo2": "Cada projeto é tratado com dedicação exclusiva, do primeiro contato até a entrega final das imagens.",
+    "footerDescricao": "Estúdio fotográfico especializado em registrar os momentos mais importantes da sua vida com arte e sensibilidade.",
+    "depoimentos": [
+      {
+        "texto": "As fotos do nosso casamento superaram todas as expectativas. Cada imagem conta uma história linda do nosso dia.",
+        "autor": "Lavínia e Matheus"
+      },
+      {
+        "texto": "Profissionalismo impecável no aniversário da minha filha. As fotos ficaram mágicas e emocionantes.",
+        "autor": "Sabrina e Lucas"
+      },
+      {
+        "texto": "O ensaio fotográfico foi uma experiência incrível. Nos sentimos à vontade e o resultado foi espetacular.",
+        "autor": "Fernanda e Bruno"
+      }
+    ]
+  },
+  "quemSomos": {
+    "subtitulo": "Nossa história e valores",
+    "citacao": "Cada fotografia é uma memória que atravessa o tempo. Nosso propósito é capturar esses instantes com autenticidade e beleza.",
+    "historiaParagrafo1": "O estúdio Leonardo Ribeiro Fotografia nasceu em 2010, fruto da paixão de Leonardo por registrar momentos especiais. O que começou como um hobby logo se transformou em um estúdio reconhecido pela qualidade e dedicação em cada projeto.",
+    "historiaParagrafo2": "Ao longo dos anos, expandimos nossa equipe com Ana Carolina e Yasmin, formando um time completo capaz de atender casamentos, aniversários e ensaios fotográficos com excelência. Já registramos centenas de histórias em todo o Brasil.",
+    "missao": "Entregar fotografias que emocionem e perdurem por gerações. Acreditamos que cada cliente merece um atendimento personalizado, desde o primeiro contato até a entrega final do material.",
+    "comoTrabalhamos": "Utilizamos equipamentos de última geração e técnicas de pós-produção refinadas. Nosso processo inclui reunião de briefing, cobertura completa do evento ou ensaio, seleção cuidadosa das melhores imagens e entrega em álbum digital e impresso.",
+    "valores": [
+      { "titulo": "Excelência", "texto": "Compromisso com a qualidade em cada detalhe, da captura à entrega." },
+      { "titulo": "Sensibilidade", "texto": "Olhar atento às emoções e momentos espontâneos de cada história." },
+      { "titulo": "Confiança", "texto": "Relacionamento transparente e profissional com todos os clientes." }
+    ]
+  },
+  "equipe": {
+    "subtitulo": "Profissionais apaixonados por fotografia",
+    "membros": [
+      {
+        "nome": "Leonardo Ribeiro",
+        "cargo": "Fotógrafo",
+        "descricao": "Especialista em Casamentos. Com mais de 15 anos de experiência, captura cada emoção do grande dia com sensibilidade e técnica impecável."
+      },
+      {
+        "nome": "Ana Carolina Ribeiro",
+        "cargo": "Fotógrafa",
+        "descricao": "Especialista em Ensaios Fotográficos. Transforma ideias em arte visual, criando ensaios únicos e personalizados para cada cliente."
+      },
+      {
+        "nome": "Yasmin Ribeiro",
+        "cargo": "Fotógrafa",
+        "descricao": "Especialista em Aniversários. Registra celebrações com alegria e espontaneidade, preservando cada sorriso e momento especial."
+      }
+    ]
+  }
+}

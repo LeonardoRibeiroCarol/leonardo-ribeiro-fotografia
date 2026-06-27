@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça a equipe Leonardo Ribeiro Fotografia — fotógrafos especializados em casamentos, ensaios e aniversários.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Equipe | Leonardo Ribeiro Fotografia">
+  <meta property="og:description" content="Conheça a equipe de fotógrafos do estúdio.">
+  <meta property="og:type" content="website">
+  <title>Equipe | Leonardo Ribeiro Fotografia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icones/camera.svg">
+  <style>
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+    }
+    .team-member {
+      text-align: center;
+    }
+    .team-member__photo {
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      border-radius: 4px;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--color-border);
+    }
+    .team-member__photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .team-member:hover .team-member__photo img {
+      transform: scale(1.04);
+    }
+    .team-member__name {
+      font-size: 1.75rem;
+      margin-bottom: 0.35rem;
+    }
+    .team-member__role {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: 0.75rem;
+    }
+    .team-member__specialty {
+      color: var(--color-text-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+    .team-divider {
+      width: 40px;
+      height: 1px;
+      background: var(--color-accent);
+      margin: 2.5rem auto;
+    }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-branco.png" alt="Leonardo Ribeiro Fotografia" class="header__logo-img">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Início</a></li>
+          <li class="nav__dropdown" id="galeriaDropdown">
+            <span class="nav__link nav__dropdown-toggle">
+              Galeria
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M0 0l5 6 5-6z"/></svg>
+            </span>
+            <div class="nav__dropdown-menu">
+              <a href="casamentos.html" class="nav__dropdown-item">Casamentos</a>
+              <a href="aniversarios.html" class="nav__dropdown-item">Aniversários</a>
+              <a href="ensaios.html" class="nav__dropdown-item">Ensaios Fotográficos</a>
+            </div>
+          </li>
+          <li><a href="equipe.html" class="nav__link active">Equipe</a></li>
+          <li><a href="quem-somos.html" class="nav__link">Quem Somos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Nossa Equipe</h1>
+        <p id="equipe-subtitulo">Profissionais apaixonados por fotografia</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="team-grid">
+          <div class="team-member fade-in">
+            <div class="team-member__photo">
+              <img src="img/equipe/leonardo.png" alt="Leonardo Ribeiro" loading="lazy">
+            </div>
+            <h2 class="team-member__name" id="equipe-nome-0">Leonardo Ribeiro</h2>
+            <p class="team-member__role" id="equipe-cargo-0">Fotógrafo</p>
+            <p class="team-member__specialty" id="equipe-desc-0">Especialista em Casamentos. Com mais de 15 anos de experiência, captura cada emoção do grande dia com sensibilidade e técnica impecável.</p>
+          </div>
+
+          <div class="team-member fade-in">
+            <div class="team-member__photo">
+              <img src="img/equipe/ana-carolina.png" alt="Ana Carolina Ribeiro" loading="lazy">
+            </div>
+            <h2 class="team-member__name" id="equipe-nome-1">Ana Carolina Ribeiro</h2>
+            <p class="team-member__role" id="equipe-cargo-1">Fotógrafa</p>
+            <p class="team-member__specialty" id="equipe-desc-1">Especialista em Ensaios Fotográficos. Transforma ideias em arte visual, criando ensaios únicos e personalizados para cada cliente.</p>
+          </div>
+
+          <div class="team-member fade-in">
+            <div class="team-member__photo">
+              <img src="img/equipe/yasmin.png" alt="Yasmin Ribeiro" loading="lazy">
+            </div>
+            <h2 class="team-member__name" id="equipe-nome-2">Yasmin Ribeiro</h2>
+            <p class="team-member__role" id="equipe-cargo-2">Fotógrafa</p>
+            <p class="team-member__specialty" id="equipe-desc-2">Especialista em Aniversários. Registra celebrações com alegria e espontaneidade, preservando cada sorriso e momento especial.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top: none; padding-top: 0;">
+        <p class="footer__copy">&copy; 2025 Leonardo Ribeiro Fotografia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/seo.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script>
+    document.querySelectorAll('.fade-in').forEach((el, i) => {
+      setTimeout(() => el.classList.add('visible'), i * 150);
+    });
+  </script>
+</body>
+</html>

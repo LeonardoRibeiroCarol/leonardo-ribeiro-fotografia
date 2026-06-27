@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title th:text="${categoria.label} + ' | Admin'">Categoria | Admin</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <link rel="stylesheet" th:href="@{/admin/admin.css}">
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <a href="/admin/dashboard" class="admin-logo">Admin <span>Fotografia</span></a>
+      <div class="admin-header__actions">
+        <a href="/" class="btn btn-sm" target="_blank">Ver site</a>
+        <span sec:authentication="name">admin</span>
+        <form th:action="@{/admin/logout}" method="post">
+          <button type="submit" class="btn btn-sm">Sair</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main container">
+    <nav class="admin-breadcrumb">
+      <a href="/admin/dashboard">Dashboard</a>
+      <span>/</span>
+      <span th:text="${categoria.label}">Casamentos</span>
+    </nav>
+
+    <div class="admin-page-header">
+      <div>
+        <h1 class="admin-page-title" th:text="${categoria.label}">Casamentos</h1>
+        <p class="admin-page-subtitle" th:text="${#lists.size(albums)} + ' albuns'">0 albuns</p>
+      </div>
+      <button class="btn btn--filled" id="btnNewAlbum">+ Novo Album</button>
+    </div>
+
+    <div class="admin-albums-grid" id="albumsGrid">
+      <div th:each="album : ${albums}" class="admin-album-card" th:attr="data-id=${album.id},data-title=${album.title}">
+        <a th:href="@{/admin/galerias/{cat}/{id}(cat=${categoria.slug}, id=${album.id})}" class="admin-album-card__link">
+          <div class="admin-album-card__cover">
+            <img th:if="${album.cover != null}" th:src="${album.cover}" th:alt="${album.title}">
+            <div th:unless="${album.cover != null}" class="admin-album-card__empty">Sem fotos</div>
+          </div>
+          <div class="admin-album-card__body">
+            <h3 class="admin-album-card__title" th:text="${album.title}">Titulo</h3>
+            <span th:text="${#lists.size(album.photos)} + ' fotos'">0 fotos</span>
+            <span class="admin-album-card__hint">Clique para adicionar fotos</span>
+          </div>
+        </a>
+        <button type="button" class="admin-album-card__rename" th:attr="data-id=${album.id}" title="Renomear album">&#9998;</button>
+        <button type="button" class="admin-album-card__delete" th:attr="data-id=${album.id}" title="Excluir album">&times;</button>
+      </div>
+    </div>
+
+    <div class="admin-empty" th:if="${#lists.isEmpty(albums)}">
+      <p>Nenhum album nesta categoria. Clique em "Novo Album" para comecar.</p>
+    </div>
+  </main>
+
+  <div class="admin-modal" id="modalRenameAlbum">
+    <div class="admin-modal__content">
+      <h2>Renomear album</h2>
+      <div class="admin-field">
+        <label for="renameAlbumTitle">Titulo do album</label>
+        <input type="text" id="renameAlbumTitle" maxlength="200" placeholder="Ex: Casamento Joao e Maria">
+      </div>
+      <div class="admin-modal__actions">
+        <button type="button" class="btn" id="btnCancelRename">Cancelar</button>
+        <button type="button" class="btn btn--filled" id="btnSaveRename">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-modal" id="modalNewAlbum">
+    <div class="admin-modal__content">
+      <h2>Novo Album</h2>
+      <div class="admin-field">
+        <label for="newAlbumTitle">Titulo do album</label>
+        <input type="text" id="newAlbumTitle" maxlength="200" placeholder="Ex: Casamento Joao e Maria">
+      </div>
+      <div class="admin-modal__actions">
+        <button class="btn" id="btnCancelAlbum">Cancelar</button>
+        <button class="btn btn--filled" id="btnCreateAlbum">Criar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-toast" id="toast"></div>
+
+  <script th:inline="javascript">
+    const CATEGORIA = /*[[${categoria.slug}]]*/ 'casamentos';
+  </script>
+  <script th:src="@{/admin/admin.js}"></script>
+</body>
+</html>

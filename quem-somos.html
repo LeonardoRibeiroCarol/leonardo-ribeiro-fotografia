@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça a história do estúdio Leonardo Ribeiro Fotografia — paixão por registrar momentos especiais desde 2010.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Quem Somos | Leonardo Ribeiro Fotografia">
+  <meta property="og:description" content="História e valores do estúdio Leonardo Ribeiro Fotografia.">
+  <meta property="og:type" content="website">
+  <title>Quem Somos | Leonardo Ribeiro Fotografia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icones/camera.svg">
+  <style>
+    .about-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .about-content h2 {
+      font-size: 1.75rem;
+      margin: 2.5rem 0 1rem;
+      color: var(--color-accent);
+    }
+    .about-content p {
+      color: var(--color-text-muted);
+      margin-bottom: 1.25rem;
+      font-size: 1.05rem;
+      line-height: 1.85;
+    }
+    .about-content .lead {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--color-text);
+      font-style: italic;
+      border-left: 3px solid var(--color-accent);
+      padding-left: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .about-image {
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      border-radius: 4px;
+      margin-bottom: 3rem;
+    }
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .value-item {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: 4px;
+    }
+    .value-item h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    .value-item p {
+      font-size: 0.9rem;
+      margin-bottom: 0;
+    }
+    @media (max-width: 768px) {
+      .values-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-branco.png" alt="Leonardo Ribeiro Fotografia" class="header__logo-img">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Início</a></li>
+          <li class="nav__dropdown" id="galeriaDropdown">
+            <span class="nav__link nav__dropdown-toggle">
+              Galeria
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M0 0l5 6 5-6z"/></svg>
+            </span>
+            <div class="nav__dropdown-menu">
+              <a href="casamentos.html" class="nav__dropdown-item">Casamentos</a>
+              <a href="aniversarios.html" class="nav__dropdown-item">Aniversários</a>
+              <a href="ensaios.html" class="nav__dropdown-item">Ensaios Fotográficos</a>
+            </div>
+          </li>
+          <li><a href="equipe.html" class="nav__link">Equipe</a></li>
+          <li><a href="quem-somos.html" class="nav__link active">Quem Somos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Quem Somos</h1>
+        <p id="quem-somos-subtitulo">Nossa história e valores</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-image fade-in">
+          <img src="img/quem-somos.png" alt="Leonardo Ribeiro Fotografia" loading="lazy">
+        </div>
+
+        <div class="about-content fade-in">
+          <p class="lead" id="quem-somos-citacao">
+            "Cada fotografia é uma memória que atravessa o tempo. Nosso propósito
+            é capturar esses instantes com autenticidade e beleza."
+          </p>
+
+          <h2>Nossa História</h2>
+          <p id="quem-somos-historia-1">
+            O estúdio Leonardo Ribeiro Fotografia nasceu em 2010, fruto da paixão
+            de Leonardo por registrar momentos especiais. O que começou como um
+            hobby logo se transformou em um estúdio reconhecido pela qualidade e
+            dedicação em cada projeto.
+          </p>
+          <p id="quem-somos-historia-2">
+            Ao longo dos anos, expandimos nossa equipe com Ana Carolina e Yasmin,
+            formando um time completo capaz de atender casamentos, aniversários
+            e ensaios fotográficos com excelência. Já registramos centenas de
+            histórias em todo o Brasil.
+          </p>
+
+          <h2>Nossa Missão</h2>
+          <p id="quem-somos-missao">
+            Entregar fotografias que emocionem e perdurem por gerações. Acreditamos
+            que cada cliente merece um atendimento personalizado, desde o primeiro
+            contato até a entrega final do material.
+          </p>
+
+          <h2>Como Trabalhamos</h2>
+          <p id="quem-somos-como">
+            Utilizamos equipamentos de última geração e técnicas de pós-produção
+            refinadas. Nosso processo inclui reunião de briefing, cobertura
+            completa do evento ou ensaio, seleção cuidadosa das melhores imagens
+            e entrega em álbum digital e impresso.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-item">
+              <h3 id="valor-titulo-0">Excelência</h3>
+              <p id="valor-texto-0">Compromisso com a qualidade em cada detalhe, da captura à entrega.</p>
+            </div>
+            <div class="value-item">
+              <h3 id="valor-titulo-1">Sensibilidade</h3>
+              <p id="valor-texto-1">Olhar atento às emoções e momentos espontâneos de cada história.</p>
+            </div>
+            <div class="value-item">
+              <h3 id="valor-titulo-2">Confiança</h3>
+              <p id="valor-texto-2">Relacionamento transparente e profissional com todos os clientes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top: none; padding-top: 0;">
+        <p class="footer__copy">&copy; 2025 Leonardo Ribeiro Fotografia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/seo.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script>
+    document.querySelectorAll('.fade-in').forEach((el, i) => {
+      setTimeout(() => el.classList.add('visible'), i * 150);
+    });
+  </script>
+</body>
+</html>

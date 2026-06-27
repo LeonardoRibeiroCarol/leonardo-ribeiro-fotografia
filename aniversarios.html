@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria de aniversários — Leonardo Ribeiro Fotografia. Celebrações registradas com carinho e profissionalismo.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Aniversários | Leonardo Ribeiro Fotografia">
+  <meta property="og:description" content="Galeria de aniversários — celebrações registradas com carinho.">
+  <meta property="og:type" content="website">
+  <title>Aniversários | Leonardo Ribeiro Fotografia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/galeria.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/lightbox.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icones/camera.svg">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-branco.png" alt="Leonardo Ribeiro Fotografia" class="header__logo-img">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Início</a></li>
+          <li class="nav__dropdown open" id="galeriaDropdown">
+            <span class="nav__link nav__dropdown-toggle active">
+              Galeria
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M0 0l5 6 5-6z"/></svg>
+            </span>
+            <div class="nav__dropdown-menu">
+              <a href="casamentos.html" class="nav__dropdown-item">Casamentos</a>
+              <a href="aniversarios.html" class="nav__dropdown-item">Aniversários</a>
+              <a href="ensaios.html" class="nav__dropdown-item">Ensaios Fotográficos</a>
+            </div>
+          </li>
+          <li><a href="equipe.html" class="nav__link">Equipe</a></li>
+          <li><a href="quem-somos.html" class="nav__link">Quem Somos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Aniversários</h1>
+        <p>Galeria de álbuns</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="albums-list-view" id="albumsListView">
+          <div class="albums-grid" id="albumsGrid">
+            <div class="albums-loading">Carregando álbuns...</div>
+          </div>
+        </div>
+
+        <div class="album-view" id="albumView">
+          <div class="album-view__header">
+            <button class="btn-back" id="btnBack">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Voltar aos álbuns
+            </button>
+            <div>
+              <h2 class="album-view__title" id="albumTitle"></h2>
+              <span class="album-view__count" id="albumCount"></span>
+            </div>
+          </div>
+          <div class="photos-grid" id="photosGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top: none; padding-top: 0;">
+        <p class="footer__copy">&copy; 2025 Leonardo Ribeiro Fotografia. Todos os direitos reservados.</p>
+        <p style="margin-top:0.75rem;font-size:0.8rem;"><a class="footer__contact-link" href="#" style="color:var(--color-accent);">Contato via WhatsApp</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="lightbox__image-wrap">
+      <img class="lightbox__image" id="lightboxImage" src="" alt="">
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Próxima">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    <span class="lightbox__counter" id="lightboxCounter"></span>
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/seo.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/galeria.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initGaleria('aniversarios', 'Aniversários');
+    });
+  </script>
+</body>
+</html>

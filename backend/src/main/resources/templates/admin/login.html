@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Admin — Leonardo Ribeiro Fotografia</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <link rel="stylesheet" th:href="@{/admin/admin.css}">
+</head>
+<body class="admin-body admin-login-page">
+  <div class="admin-login">
+    <div class="admin-login__card">
+      <h1>Leonardo Ribeiro <span>Fotografia</span></h1>
+      <p>Painel Administrativo</p>
+
+      <div class="admin-alert admin-alert--error" th:if="${param.error}">Usuario ou senha invalidos.</div>
+      <div class="admin-alert admin-alert--success" th:if="${param.logout}">Logout realizado com sucesso.</div>
+
+      <form class="admin-form" th:action="@{/admin/login}" method="post">
+        <div class="admin-field">
+          <label for="username">Usuario</label>
+          <input type="text" id="username" name="username" required autofocus>
+        </div>
+        <div class="admin-field">
+          <label for="password">Senha</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit" class="btn btn--filled admin-btn-full">Entrar</button>
+      </form>
+      <p style="margin-top:1.25rem;font-size:0.75rem;color:var(--color-text-muted);text-align:center;">
+        Apos o primeiro acesso, altere a senha em <a href="/admin/senha" style="color:var(--color-accent);">/admin/senha</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

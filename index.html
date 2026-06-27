@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Leonardo Ribeiro Fotografia — Estúdio especializado em casamentos, aniversários e ensaios fotográficos. Registramos seus momentos mais especiais.">
+  <meta name="keywords" content="fotografia, casamento, aniversário, ensaio fotográfico, estúdio fotográfico">
+  <meta name="author" content="Leonardo Ribeiro Fotografia">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Leonardo Ribeiro Fotografia">
+  <meta property="og:description" content="Estúdio especializado em casamentos, aniversários e ensaios fotográficos.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/banners/hero.png">
+  <title>Leonardo Ribeiro Fotografia | Estúdio de Fotografia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icones/camera.svg">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-branco.png" alt="Leonardo Ribeiro Fotografia" class="header__logo-img">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link active">Início</a></li>
+          <li class="nav__dropdown" id="galeriaDropdown">
+            <span class="nav__link nav__dropdown-toggle">
+              Galeria
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M0 0l5 6 5-6z"/></svg>
+            </span>
+            <div class="nav__dropdown-menu">
+              <a href="casamentos.html" class="nav__dropdown-item">Casamentos</a>
+              <a href="aniversarios.html" class="nav__dropdown-item">Aniversários</a>
+              <a href="ensaios.html" class="nav__dropdown-item">Ensaios Fotográficos</a>
+            </div>
+          </li>
+          <li><a href="equipe.html" class="nav__link">Equipe</a></li>
+          <li><a href="quem-somos.html" class="nav__link">Quem Somos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" style="background-image: url('banners/hero.png');"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span id="hero-subtitulo">Estúdio de Fotografia</span>
+          <span id="hero-nome">Leonardo Ribeiro</span>
+        </h1>
+        <p class="hero__text" id="hero-texto">
+          Transformamos momentos em memórias eternas. Especialistas em casamentos,
+          aniversários e ensaios fotográficos com elegância e sensibilidade.
+        </p>
+        <div class="hero__cta">
+          <a href="casamentos.html" class="btn btn--filled">Ver Galerias</a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="section about-preview">
+      <div class="container">
+        <div class="about-preview fade-in">
+          <div class="about-preview__image">
+            <img class="site-estudio-img" src="img/estudio.png" alt="Leonardo Ribeiro Fotografia" loading="lazy">
+          </div>
+          <div class="about-preview__content">
+            <h2 id="about-titulo">Arte em cada clique</h2>
+            <p id="about-p1">
+              Há mais de uma década registramos histórias de amor, celebrações e
+              momentos únicos. Nossa equipe combina técnica refinada com olhar
+              artístico para entregar fotografias que emocionam.
+            </p>
+            <p id="about-p2">
+              Cada projeto é tratado com dedicação exclusiva, do primeiro contato
+              até a entrega final das imagens.
+            </p>
+            <a href="quem-somos.html" class="btn">Conheça nossa história</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section highlights">
+      <div class="container">
+        <h2 class="section-title fade-in">Nossas Especialidades</h2>
+        <p class="section-subtitle fade-in">Galerias em destaque</p>
+        <div class="highlights__grid">
+          <a href="casamentos.html" class="highlight-card fade-in">
+            <img class="highlight-card__img" src="galerias/casamentos/album01/01.jpg" alt="Casamentos" loading="lazy">
+            <div class="highlight-card__overlay">
+              <h3 class="highlight-card__title">Casamentos</h3>
+              <span class="highlight-card__link">Ver galeria →</span>
+            </div>
+          </a>
+          <a href="aniversarios.html" class="highlight-card fade-in">
+            <img class="highlight-card__img" src="galerias/aniversarios/album01/01.jpg" alt="Aniversários" loading="lazy">
+            <div class="highlight-card__overlay">
+              <h3 class="highlight-card__title">Aniversários</h3>
+              <span class="highlight-card__link">Ver galeria →</span>
+            </div>
+          </a>
+          <a href="ensaios.html" class="highlight-card fade-in">
+            <img class="highlight-card__img" src="galerias/ensaios/album01/01.jpg" alt="Ensaios Fotográficos" loading="lazy">
+            <div class="highlight-card__overlay">
+              <h3 class="highlight-card__title">Ensaios</h3>
+              <span class="highlight-card__link">Ver galeria →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <h2 class="section-title fade-in">Depoimentos</h2>
+        <p class="section-subtitle fade-in">O que nossos clientes dizem</p>
+        <div class="testimonials__grid">
+          <div class="testimonial fade-in">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text" id="depoimento-texto-0">
+              "As fotos do nosso casamento superaram todas as expectativas.
+              Cada imagem conta uma história linda do nosso dia."
+            </p>
+            <span class="testimonial__author" id="depoimento-autor-0">— Lavínia e Matheus</span>
+          </div>
+          <div class="testimonial fade-in">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text" id="depoimento-texto-1">
+              "Profissionalismo impecável no aniversário da minha filha.
+              As fotos ficaram mágicas e emocionantes."
+            </p>
+            <span class="testimonial__author" id="depoimento-autor-1">— Sabrina e Lucas</span>
+          </div>
+          <div class="testimonial fade-in">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text" id="depoimento-texto-2">
+              "O ensaio fotográfico foi uma experiência incrível.
+              Nos sentimos à vontade e o resultado foi espetacular."
+            </p>
+            <span class="testimonial__author" id="depoimento-autor-2">— Fernanda e Bruno</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">Leonardo Ribeiro <span>Fotografia</span></div>
+          <p class="footer__desc" id="footer-desc">
+            Estúdio fotográfico especializado em registrar os momentos
+            mais importantes da sua vida com arte e sensibilidade.
+          </p>
+          <div class="footer__social">
+            <a id="site-instagram" class="site-instagram" href="https://www.instagram.com/leonardo_ribeiro_fotografia/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a id="site-facebook" class="site-facebook" href="https://www.facebook.com/leonardo.ribeiro.1675275" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__title">Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="casamentos.html">Casamentos</a></li>
+            <li><a href="aniversarios.html">Aniversários</a></li>
+            <li><a href="ensaios.html">Ensaios</a></li>
+            <li><a href="equipe.html">Equipe</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Contato</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span id="site-telefone">(24) 99977-4720</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span id="site-email">Leonardoribeirofotografo@hotmail.com</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span id="site-cidade">R. Joana D'arc, 182 - Lot. Airuoca, Barra Mansa, RJ — Brasil</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2025 Leonardo Ribeiro Fotografia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/seo.js"></script>
+  <script src="js/site-images.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/home.js"></script>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on('init', function (user) {
+        if (!user) {
+          window.netlifyIdentity.on('login', function () {
+            document.location.href = '/cms/';
+          });
+        }
+      });
+    }
+  </script>
+</body>
+</html>

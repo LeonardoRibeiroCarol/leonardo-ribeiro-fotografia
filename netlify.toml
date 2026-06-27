@@ -1,0 +1,27 @@
+[build]
+  command = "node scripts/sync-titulos.js"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/cms"
+  to = "/cms/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/cms/*"
+  to = "/cms/index.html"
+  status = 200
+
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/cms/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"

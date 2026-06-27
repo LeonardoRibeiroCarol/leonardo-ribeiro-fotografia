@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alterar Senha | Admin</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <link rel="stylesheet" th:href="@{/admin/admin.css}">
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <a href="/admin/dashboard" class="admin-logo">Admin <span>Fotografia</span></a>
+      <div class="admin-header__actions">
+        <a href="/" class="btn btn-sm" target="_blank">Ver site</a>
+        <span sec:authentication="name">admin</span>
+        <form th:action="@{/admin/logout}" method="post">
+          <button type="submit" class="btn btn-sm">Sair</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main container">
+    <nav class="admin-breadcrumb">
+      <a href="/admin/dashboard">Dashboard</a>
+      <span>/</span>
+      <span>Alterar senha</span>
+    </nav>
+
+    <h1 class="admin-page-title">Alterar Senha</h1>
+    <p class="admin-page-subtitle">Use uma senha forte com pelo menos 6 caracteres</p>
+
+    <div class="admin-form-card">
+      <div class="admin-field">
+        <label for="senhaAtual">Senha atual</label>
+        <input type="password" id="senhaAtual" autocomplete="current-password">
+      </div>
+      <div class="admin-field">
+        <label for="novaSenha">Nova senha</label>
+        <input type="password" id="novaSenha" autocomplete="new-password">
+      </div>
+      <div class="admin-field">
+        <label for="confirmarSenha">Confirmar nova senha</label>
+        <input type="password" id="confirmarSenha" autocomplete="new-password">
+      </div>
+      <button class="btn btn--filled" id="btnChangePassword">Salvar nova senha</button>
+    </div>
+  </main>
+
+  <div class="admin-toast" id="toast"></div>
+  <script th:src="@{/admin/admin.js}"></script>
+</body>
+</html>

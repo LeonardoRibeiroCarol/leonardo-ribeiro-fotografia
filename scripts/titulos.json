@@ -1,0 +1,44 @@
+{
+  "casamentos": [
+    "Casamento - Larissa e Junior",
+    "Casamento Lucas e Fernanda",
+    "Casamento Rafael e Ana",
+    "Casamento Pedro e Juliana",
+    "Casamento Marcos e Camila",
+    "Casamento André e Beatriz",
+    "Casamento Felipe e Larissa",
+    "Casamento Gustavo e Patrícia",
+    "Casamento Ricardo e Amanda",
+    "Casamento Bruno e Carolina",
+    "Casamento Diego e Renata",
+    "Casamento Thiago e Vanessa"
+  ],
+  "aniversarios": [
+    "Aniversário de 1 Ano — Sofia",
+    "Aniversário de 5 Anos — Miguel",
+    "Aniversário de 15 Anos — Isabella",
+    "Aniversário de 30 Anos — Roberto",
+    "Aniversário de 40 Anos — Claudia",
+    "Aniversário de 50 Anos — Antonio",
+    "Aniversário de 7 Anos — Helena",
+    "Aniversário de 10 Anos — Gabriel",
+    "Aniversário de 18 Anos — Laura",
+    "Aniversário de 25 Anos — Fernanda",
+    "Aniversário de 3 Anos — Arthur",
+    "Aniversário de 60 Anos — Maria"
+  ],
+  "ensaios": [
+    "Ensaio Gestante — Mariana",
+    "Ensaio Casal — Paulo e Letícia",
+    "Ensaio Individual — Julia",
+    "Ensaio Família — Silva",
+    "Ensaio Newborn — Theo",
+    "Ensaio Corporativo — Tech Corp",
+    "Ensaio Externo — Praia",
+    "Ensaio Urbano — Centro",
+    "Ensaio Noiva — Caroline",
+    "Ensaio Debutante — Bianca",
+    "Ensaio Pets — Luna e Max",
+    "Ensaio Book — Modelo Ana"
+  ]
+}

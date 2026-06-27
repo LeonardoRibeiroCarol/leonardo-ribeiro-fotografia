@@ -1,0 +1,7 @@
+backend/
+tools/
+uploads/
+.git/
+*.bat
+scripts/*.ps1
+scripts/titulos.json

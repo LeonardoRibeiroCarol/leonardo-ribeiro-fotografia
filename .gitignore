@@ -1,0 +1,26 @@
+# Ferramentas locais (Maven incluido no projeto)
+tools/apache-maven-3.9.6/
+tools/maven.zip
+
+# Backend
+backend/target/
+backend/data/
+
+# Banco local H2
+data/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads locais (nao versionar)
+uploads/
+
+# Node (se usar npm localmente)
+node_modules/

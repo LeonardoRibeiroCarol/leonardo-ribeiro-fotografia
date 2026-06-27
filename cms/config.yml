@@ -1,0 +1,96 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+locale: pt
+
+collections:
+  - name: site
+    label: Textos do Site
+    files:
+      - label: Conteudo completo
+        name: site
+        file: content/site.json
+        fields:
+          - { label: Dominio, name: dominio, widget: string }
+          - { label: WhatsApp (somente numeros), name: whatsapp, widget: string }
+          - { label: Mensagem WhatsApp, name: whatsappMessage, widget: text }
+          - { label: E-mail, name: email, widget: string }
+          - { label: Telefone, name: telefone, widget: string }
+          - { label: Endereco, name: cidade, widget: string }
+          - { label: Instagram, name: instagram, widget: string }
+          - { label: Facebook, name: facebook, widget: string }
+          - label: Pagina Inicial
+            name: home
+            widget: object
+            fields:
+              - { label: Subtitulo do banner, name: heroSubtitulo, widget: string }
+              - { label: Nome no banner, name: heroNome, widget: string }
+              - { label: Texto do banner, name: heroTexto, widget: text }
+              - { label: Titulo "Arte em cada clique", name: aboutTitulo, widget: string }
+              - { label: Sobre paragrafo 1, name: aboutParagrafo1, widget: text }
+              - { label: Sobre paragrafo 2, name: aboutParagrafo2, widget: text }
+              - { label: Descricao do rodape, name: footerDescricao, widget: text }
+              - label: Depoimentos
+                name: depoimentos
+                widget: list
+                max: 3
+                fields:
+                  - { label: Texto, name: texto, widget: text }
+                  - { label: Autor, name: autor, widget: string }
+          - label: Quem Somos
+            name: quemSomos
+            widget: object
+            fields:
+              - { label: Subtitulo, name: subtitulo, widget: string }
+              - { label: Citacao, name: citacao, widget: text }
+              - { label: Historia paragrafo 1, name: historiaParagrafo1, widget: text }
+              - { label: Historia paragrafo 2, name: historiaParagrafo2, widget: text }
+              - { label: Missao, name: missao, widget: text }
+              - { label: Como trabalhamos, name: comoTrabalhamos, widget: text }
+              - label: Valores
+                name: valores
+                widget: list
+                max: 3
+                fields:
+                  - { label: Titulo, name: titulo, widget: string }
+                  - { label: Texto, name: texto, widget: text }
+          - label: Equipe
+            name: equipe
+            widget: object
+            fields:
+              - { label: Subtitulo, name: subtitulo, widget: string }
+              - label: Membros
+                name: membros
+                widget: list
+                max: 3
+                fields:
+                  - { label: Nome, name: nome, widget: string }
+                  - { label: Cargo, name: cargo, widget: string }
+                  - { label: Descricao, name: descricao, widget: text }
+
+  - name: galerias
+    label: Titulos das Galerias
+    files:
+      - label: Todos os albuns
+        name: titulos
+        file: content/titulos.json
+        fields:
+          - label: Casamentos
+            name: casamentos
+            widget: list
+            max: 12
+            field: { label: Titulo do album, name: titulo, widget: string }
+          - label: Aniversarios
+            name: aniversarios
+            widget: list
+            max: 12
+            field: { label: Titulo do album, name: titulo, widget: string }
+          - label: Ensaios
+            name: ensaios
+            widget: list
+            max: 12
+            field: { label: Titulo do album, name: titulo, widget: string }

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title th:text="${album.title} + ' | Admin'">Album | Admin</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <link rel="stylesheet" th:href="@{/admin/admin.css}">
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <a href="/admin/dashboard" class="admin-logo">Admin <span>Fotografia</span></a>
+      <div class="admin-header__actions">
+        <a href="/" class="btn btn-sm" target="_blank">Ver site</a>
+        <span sec:authentication="name">admin</span>
+        <form th:action="@{/admin/logout}" method="post">
+          <button type="submit" class="btn btn-sm">Sair</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main container">
+    <nav class="admin-breadcrumb">
+      <a href="/admin/dashboard">Dashboard</a>
+      <span>/</span>
+      <a th:href="@{/admin/galerias/{cat}(cat=${categoria.slug})}" th:text="${categoria.label}">Categoria</a>
+      <span>/</span>
+      <span id="albumBreadcrumbTitle" th:text="${album.title}">Album</span>
+    </nav>
+
+    <div class="admin-page-header">
+      <div class="admin-title-edit">
+        <label class="admin-title-edit__label" for="albumTitle">Nome do album</label>
+        <div class="admin-title-edit__row">
+          <input type="text" id="albumTitle" th:value="${album.title}" maxlength="200" placeholder="Titulo do album">
+          <button type="button" class="btn btn-sm" id="btnSaveTitle">Salvar nome</button>
+        </div>
+      </div>
+      <label class="btn btn--filled admin-upload-btn">
+        + Adicionar fotos
+        <input type="file" id="photoUpload" accept="image/jpeg,image/png,image/webp" multiple hidden>
+      </label>
+    </div>
+
+    <p class="admin-page-subtitle" id="photoCount" th:text="${#lists.size(album.photos)} + ' / 15 fotos'">0 / 15 fotos</p>
+
+    <div class="admin-dropzone" id="dropzone">
+      <p>Arraste fotos aqui ou clique em "+ Adicionar fotos"</p>
+      <span>JPG, PNG ou WEBP — maximo 15 fotos por album (20 MB cada)</span>
+    </div>
+
+    <div class="admin-photos-grid" id="photosGrid">
+      <div th:each="photo, stat : ${album.photos}" class="admin-photo-card" th:attr="data-filename=${#strings.substringAfterLast(photo, '/')}">
+        <img th:src="${photo}" th:alt="'Foto ' + ${stat.index + 1}">
+        <div class="admin-photo-card__actions">
+          <label class="admin-photo-card__replace" th:title="'Substituir foto'">
+            ↻
+            <input type="file" class="replace-input" accept="image/jpeg,image/png,image/webp" hidden>
+          </label>
+          <button class="admin-photo-card__delete" title="Excluir foto">&times;</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="admin-empty" th:if="${#lists.isEmpty(album.photos)}">
+      <p>Nenhuma foto neste album. Clique em "Adicionar foto" para fazer upload.</p>
+    </div>
+  </main>
+
+  <div class="admin-toast" id="toast"></div>
+
+  <div class="admin-loading" id="adminLoading">
+    <div class="admin-loading__spinner"></div>
+    <p>Enviando fotos...</p>
+  </div>
+
+  <script th:inline="javascript">
+    const CATEGORIA = /*[[${categoria.slug}]]*/ 'casamentos';
+    const ALBUM_ID = /*[[${album.id}]]*/ 'album01';
+  </script>
+  <script th:src="@{/admin/admin.js}"></script>
+</body>
+</html>

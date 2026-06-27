@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Admin</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <link rel="stylesheet" th:href="@{/admin/admin.css}">
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <a href="/admin/dashboard" class="admin-logo">Admin <span>Fotografia</span></a>
+      <div class="admin-header__actions">
+        <a href="/" class="btn btn-sm" target="_blank">Ver site</a>
+        <span sec:authentication="name">admin</span>
+        <form th:action="@{/admin/logout}" method="post">
+          <button type="submit" class="btn btn-sm">Sair</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main container">
+    <h1 class="admin-page-title">Gerenciar Galerias</h1>
+    <p class="admin-page-subtitle">Selecione uma categoria para gerenciar albuns e fotos</p>
+
+    <div class="admin-categories">
+      <a th:each="cat : ${categorias}"
+         th:href="@{/admin/galerias/{slug}(slug=${cat.slug})}"
+         class="admin-category-card">
+        <h2 th:text="${cat.label}">Casamentos</h2>
+        <span>Gerenciar albuns →</span>
+      </a>
+    </div>
+
+    <div class="admin-info">
+      <h3>Como usar</h3>
+      <ul>
+        <li>Escolha uma categoria e abra um album</li>
+        <li>Renomeie albuns pelo icone de lapis ou dentro do album</li>
+        <li>Adicione ate 15 fotos por album (arraste ou clique em "+ Adicionar fotos")</li>
+        <li>Substitua ou exclua fotos passando o mouse sobre elas</li>
+        <li>As alteracoes aparecem automaticamente no site publico</li>
+      </ul>
+      <p style="margin-top:1rem;"><a href="/admin/senha">Alterar senha do admin →</a></p>
+    </div>
+  </main>
+</body>
+</html>
